@@ -26,7 +26,6 @@ author. · [paper](https://doi.org/10.1007/978-981-96-7036-9_14) · [arxiv](http
 
 **Locatepro** — business-location suitability with XGBoost + satellite features (Sentinel-1, Landsat, Earth Engine, NDWI, nighttime light). 12,000+ POIs from Google Places API. **80%+ accuracy**, deployed. · [live](https://poi-next-app.vercel.app/)
 
-**Placify** — full-stack platform connecting students with companies: browse/filter/apply to internships, company listings + applicant management, admin verification. role-based access, in-app notifications, custom responsive design. · [live](https://placify-iota.vercel.app)
 
 ## tools i use
 
